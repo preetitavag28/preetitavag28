@@ -1,6 +1,6 @@
 # 👋 Hey there, I'm Preeti Tavag
 
-🎓 MCA Graduate | 💻 Web Developer | 🚀 Tech Enthusiast
+🎓 MCA Graduate  | 🚀 Tech Enthusiast
 
 ---
 
@@ -19,7 +19,7 @@
 HTML CSS  JavaScript  PHP .C++ . Python
 
 🗄️ **Database**
-MySQL,Firebase,MongoDb
+MySQL,Firebase,MongoDb, PostgreSQL
 
 ⚙️ **Tools & Platforms**
 Git • GitHub • VS Code • XAMPP
