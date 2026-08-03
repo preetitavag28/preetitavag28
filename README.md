@@ -24,9 +24,25 @@ MySQL,Firebase,MongoDb, PostgreSQL
 ⚙️ **Tools & Platforms**
 Git • GitHub • VS Code • XAMPP
 
+**Frameworks & Libraries**
+Streamlit
+Spring Boot
+React.js
+Node.js
+Express.js
+TensorFlow
+Flask
+OpenCV
+Tailwind CSS
+
 ---
 
 ## 🚀 Projects
+
+ **MemPalace Studio**
+Tech: Python, Streamlit, MemPalace, Git, GitHub
+
+A modern graphical interface for the MemPalace AI Memory System that allows users to mine projects, search memories, browse stored knowledge, and manage AI memory through an intuitive dashboard.
 
 🍔 **Food Delivery Web App**
 → Browse food, add to cart, place orders
