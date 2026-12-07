@@ -83,3 +83,13 @@ A modern graphical interface for the MemPalace AI Memory System that allows user
 
 ![Contribution Snake](https://raw.githubusercontent.com/preetitavag28/preetitavag28/output/github-contribution-grid-snake.svg)
 <h2 align="center">
+
+<div align="center">
+
+  <h3>✨ Thanks for visiting my GitHub profile! ✨</h3>
+
+  <p>Let's connect, collaborate and build something amazing together!</p>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
+
+</div>
