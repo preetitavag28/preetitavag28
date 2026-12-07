@@ -1,3 +1,14 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Preeti%20Tavag&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+</div>
+
+<h3 align="center">
+  💻 Full Stack Developer | AI & ML Enthusiast
+</h3>
+
+<p align="center">
+  Building useful applications with code and creativity ✨
+</p>
 # 👋 Hey there, I'm Preeti Tavag
 
 🎓 MCA Graduate  | 🚀 Tech Enthusiast
