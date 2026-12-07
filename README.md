@@ -14,7 +14,9 @@
 🎓 MCA Graduate  | 🚀 Tech Enthusiast
 
 ---
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=preetitavag28&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
 ## 🌟 About Me
 
 ✨ Passionate about building **user-friendly web applications**
@@ -22,10 +24,6 @@
 📚 Currently learning and improving every day
 🎯 Goal: Become a skilled Software Developer
 
----
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=preetitavag28&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
 
 ## 🛠️ Tech Stack
 
