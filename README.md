@@ -23,6 +23,9 @@
 🎯 Goal: Become a skilled Software Developer
 
 ---
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=preetitavag28&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
 
 ## 🛠️ Tech Stack
 
