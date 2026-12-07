@@ -76,8 +76,8 @@ A modern graphical interface for the MemPalace AI Memory System that allows user
 
 💬 I love turning ideas into real projects and learning new tech every day 🚀
 
----
+
+⭐ *“Code. Learn. Build. Repeat.”*
 ## 🐍 GitHub Contribution Snake
 
 ![Contribution Snake](https://raw.githubusercontent.com/preetitavag28/preetitavag28/output/github-contribution-grid-snake.svg)
-⭐ *“Code. Learn. Build. Repeat.”*
