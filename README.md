@@ -8,9 +8,6 @@
 
 </div>
 
-<p align="center">
-  Building useful applications with code and creativity ✨
-</p>
 # 👋 Hey there, I'm Preeti Tavag
 
 🎓 MCA Graduate  | 🚀 Tech Enthusiast
