@@ -1,4 +1,13 @@
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:164E63,100:0F766E&height=200&section=header&text=PREETI%20TAVAG&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+
+<h2>Full Stack Developer | AI & ML Enthusiast</h2>
+
+<p>Building useful applications with Java, Python, React and AI.</p>
+
+</div>
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Preeti%20Tavag&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 </div>
 
